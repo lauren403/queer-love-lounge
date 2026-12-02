@@ -183,6 +183,18 @@
   force = true
 
 [[redirects]]
+  from = "/lounge-words.html"
+  to = "/lounge-words"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/words"
+  to = "/lounge-words"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/privacy.html"
   to = "/privacy"
   status = 301
