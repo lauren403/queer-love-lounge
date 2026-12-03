@@ -166,7 +166,19 @@
 
 [[redirects]]
   from = "/find-the-miss.html"
-  to = "/find-the-miss"
+  to = "/find-the-almost"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/find-the-miss"
+  to = "/find-the-almost"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/find-the-almost.html"
+  to = "/find-the-almost"
   status = 301
   force = true
 
@@ -179,6 +191,18 @@
 [[redirects]]
   from = "/lounge-method-cards.html"
   to = "/lounge-method-cards"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/lounge-words.html"
+  to = "/lounge-words"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/words"
+  to = "/lounge-words"
   status = 301
   force = true
 

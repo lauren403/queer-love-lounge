@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Find the Miss: a 3 minute couples quiz | Queer Love Lounge</title>
+<title>Find the Almost: a 3 minute couples quiz | Queer Love Lounge</title>
 <meta name="description" content="A free three minute quiz for couples: find the loop you keep landing in, and one small repair to try tonight. Queer led, online across Australia.">
-<link rel="canonical" href="https://queerlovelounge.com.au/find-the-miss">
-<meta property="og:title" content="Find the Miss: a 3 minute couples quiz">
+<link rel="canonical" href="https://queerlovelounge.com.au/find-the-almost">
+<meta property="og:title" content="Find the Almost: a 3 minute couples quiz">
 <meta property="og:description" content="Find the loop you keep landing in, and one small repair to try tonight. A free, queer led 3 minute quiz for couples.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://queerlovelounge.com.au/find-the-miss">
+<meta property="og:url" content="https://queerlovelounge.com.au/find-the-almost">
 <meta property="og:image" content="https://queerlovelounge.com.au/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -38,8 +38,8 @@
 <meta name="theme-color" content="#D7F25A">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Queer Love Lounge: Find the Miss couples quiz","description":"A free 3 minute quiz for couples: find the miss (the loop you keep landing in) and one small repair to try tonight. Queer led, online across Australia.","url":"https://queerlovelounge.com.au/find-the-miss","telephone":"+61493117185","email":"lovelounge@queerlovelounge.com.au","areaServed":{"@type":"Country","name":"Australia"},"parentOrganization":{"@type":"Organization","name":"Body Belonging Clinic"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Queer Love Lounge","item":"https://queerlovelounge.com.au/"},{"@type":"ListItem","position":2,"name":"Find the Miss quiz","item":"https://queerlovelounge.com.au/find-the-miss"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Queer Love Lounge: Find the Almost couples quiz","description":"A free 3 minute quiz for couples: find the almost (the loop you keep landing in) and one small repair to try tonight. Queer led, online across Australia.","url":"https://queerlovelounge.com.au/find-the-almost","telephone":"+61493117185","email":"lovelounge@queerlovelounge.com.au","areaServed":{"@type":"Country","name":"Australia"},"parentOrganization":{"@type":"Organization","name":"Body Belonging Clinic"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Queer Love Lounge","item":"https://queerlovelounge.com.au/"},{"@type":"ListItem","position":2,"name":"Find the Almost quiz","item":"https://queerlovelounge.com.au/find-the-almost"}]}</script>
 <style>
 :root{
   --lime:#D7F25A; --ink:#141A33; --hotline:#E5322D; --blush:#F8D5CF;
@@ -223,11 +223,11 @@ body.dark footer{border-top-color:rgba(248,213,207,.3)}
     <div class="hearts" aria-hidden="true">
       <svg viewBox="-30 0 160 90"><path class="l" d="M47 84 L10 47 C-1 35 1 14 17 8 C31 3 41 10 47 21 Z" style="transform:translateX(-22px)"/><path class="r" d="M53 84 L90 47 C101 35 99 14 83 8 C69 3 59 10 53 21 Z" style="transform:translateX(22px)"/></svg>
     </div>
-    <h1>Find the miss.</h1>
+    <h1>Find the almost.</h1>
     <p class="answer">The moment one of you reaches, and it does not quite land.</p>
     <div class="copy">
       <p>Eight questions, about three minutes. You will see the loop you keep landing in, what it might be protecting, and one sentence to try tonight.</p>
-      <p>Take it on your own first. Then send it to your partner, or partners. Where your answers differ is usually where the miss lives.</p>
+      <p>Take it on your own first. Then send it to your partner, or partners. Where your answers differ is usually where the almost lives.</p>
     </div>
     <div class="sent" id="sent" hidden></div>
     <button class="go" id="start" type="button">Start the quiz</button>
@@ -259,10 +259,10 @@ body.dark footer{border-top-color:rgba(248,213,207,.3)}
     </div>
     <p class="label">Your rhythm right now</p>
     <h2 class="rname" id="rname" tabindex="-1">Your result</h2>
-    <p class="bridge">What is working and where the miss happens are usually the same strength, turned up a little too loud.</p>
+    <p class="bridge">What is working and where the almost happens are usually the same strength, turned up a little too loud.</p>
     <div class="rgrid">
       <div><p class="label">What is working</p><p id="rbody"></p></div>
-      <div><p class="label">Where the miss happens</p><p id="rslip"></p></div>
+      <div><p class="label">Where the almost happens</p><p id="rslip"></p></div>
       <div><p class="label">What it might be protecting</p><p id="runder"></p></div>
     </div>
     <p class="split" id="rsplit" hidden></p>
@@ -517,13 +517,13 @@ body.dark footer{border-top-color:rgba(248,213,207,.3)}
     var second=null;
     ORDER.forEach(function(k){if(k!==best&&score[k]===top&&!second)second=k;});
     var sp=$("rsplit");
-    if(second){sp.innerHTML="Your answers were split evenly with <b>"+ARCH[second].name+"</b>. <a href=\"https://queerlovelounge.com.au/find-the-miss?r="+second+"\" target=\"_blank\" rel=\"noopener\">Read that one too</a>, and keep whichever sounds more like you.";sp.hidden=false;}else{sp.hidden=true;}
+    if(second){sp.innerHTML="Your answers were split evenly with <b>"+ARCH[second].name+"</b>. <a href=\"https://queerlovelounge.com.au/find-the-almost?r="+second+"\" target=\"_blank\" rel=\"noopener\">Read that one too</a>, and keep whichever sounds more like you.";sp.hidden=false;}else{sp.hidden=true;}
     $("rsafe").hidden=!(a.safe||score.flare>=3);
     var c=$("compare");
     if(theirs){
       c.innerHTML=theirs===best
         ? "You both landed on <b>"+a.name+"</b>. Same rhythm, which can make it easier to talk about."
-        : "They landed on <b>"+ARCH[theirs].name+"</b>. You landed on <b>"+a.name+"</b>. That gap is usually where the miss lives, and it is worth talking about together.";
+        : "They landed on <b>"+ARCH[theirs].name+"</b>. You landed on <b>"+a.name+"</b>. That gap is usually where the almost lives, and it is worth talking about together.";
       c.hidden=false;
     } else { c.hidden=true; }
     show(sR);
@@ -541,9 +541,9 @@ body.dark footer{border-top-color:rgba(248,213,207,.3)}
   $("bookBtn").addEventListener("click",function(){track("quiz_book_call");});
   $("homeBtn").addEventListener("click",function(){track("quiz_at_home");});
   $("shareBtn").addEventListener("click",function(){
-    var url="https://queerlovelounge.com.au/find-the-miss"+($("withMine").checked&&best?"?with="+best:"");
+    var url="https://queerlovelounge.com.au/find-the-almost"+($("withMine").checked&&best?"?with="+best:"");
     var ok=$("shareOk");
-    if(navigator.share){navigator.share({title:"Find the miss",text:"Take this on your own, then we can compare.",url:url}).catch(function(){});}
+    if(navigator.share){navigator.share({title:"Find the almost",text:"Take this on your own, then we can compare.",url:url}).catch(function(){});}
     else if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){ok.hidden=false;});}
     else{ok.textContent=url;ok.hidden=false;}
     track("quiz_share",{with_result:$("withMine").checked});
