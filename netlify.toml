@@ -166,7 +166,19 @@
 
 [[redirects]]
   from = "/find-the-miss.html"
-  to = "/find-the-miss"
+  to = "/find-the-almost"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/find-the-miss"
+  to = "/find-the-almost"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/find-the-almost.html"
+  to = "/find-the-almost"
   status = 301
   force = true
 
