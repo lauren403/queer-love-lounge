@@ -94,7 +94,7 @@ h1 .A{display:block;font-family:var(--a);font-style:italic;font-weight:300;text-
     <li><a class="door red js-book js-start" data-item="free_chat" href="https://clientportal.zandahealth.com/clientportal/bodybelongingclinic/appointment-booking"><span class="k">Free · 15 minutes · Online</span><span class="t">Book a free 15 minute chat</span><span class="s">Nothing is paid when you book.</span></a></li>
   </ul>
   <ul class="more">
-    <li><a class="js-start" data-item="cards" href="/lounge-method-cards">Ten free cards</a></li>
+    <li><a class="js-start" data-item="cards" href="/lounge-words">Lounge Words, free deck</a></li>
     <li><a class="js-start" data-item="library" href="/guides/">The Lounge Library</a></li>
     <li><a class="js-start" data-item="home" href="/">Fees and how it works</a></li>
   </ul>
@@ -141,7 +141,7 @@ document.querySelectorAll(".js-book").forEach(function(a){a.target="_blank";a.re
 })();
 // Booking-click conversion tracking (fires only when consent granted + analytics loaded)
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".js-book");if(!a)return;var door=/first session/i.test(a.textContent)?"first_session":"free_call";try{if(window.gtag)gtag("event","generate_lead",{method:"zanda",door:door,value:1});}catch(_){}});
-document.addEventListener("submit",function(e){if(e.target&&e.target.classList&&e.target.classList.contains("ml-block-form")){try{if(window.gtag)gtag("event","sign_up",{method:"mailerlite",content_name:"ten cards"});}catch(_){}}},true);
+document.addEventListener("submit",function(e){if(e.target&&e.target.classList&&e.target.classList.contains("ml-block-form")){try{if(window.gtag)gtag("event","sign_up",{method:"mailerlite",content_name:"lounge words"});}catch(_){}}},true);
 </script>
 
 <script>

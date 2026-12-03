@@ -88,19 +88,19 @@
 
 # ------------------------------------------------------------------
 # The 75 card library is retired from the public site while the deck
-# is rebuilt (decided 7 October 2026). The ten card page replaces it.
-# The file stays in the repo for session use; these rules stop it
-# being served, and send every old link to the ten.
+# is rebuilt (decided 7 October 2026). The Lounge Words deck replaces
+# it (3 December 2026). The files stay in the repo for session use;
+# these rules stop them being served, and send every old link to the deck.
 # ------------------------------------------------------------------
 [[redirects]]
   from = "/lounge-method-deck.html"
-  to = "/lounge-method-cards"
+  to = "/lounge-words"
   status = 301
   force = true
 
 [[redirects]]
   from = "/lounge-method-deck"
-  to = "/lounge-method-cards"
+  to = "/lounge-words"
   status = 301
   force = true
 
@@ -189,8 +189,14 @@
   force = true
 
 [[redirects]]
+  from = "/lounge-method-cards"
+  to = "/lounge-words"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/lounge-method-cards.html"
-  to = "/lounge-method-cards"
+  to = "/lounge-words"
   status = 301
   force = true
 
