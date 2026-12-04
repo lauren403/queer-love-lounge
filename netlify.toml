@@ -10,12 +10,16 @@
 
 # ------------------------------------------------------------------
 # Security & privacy headers.
-# CSP is REPORT-ONLY to start. This site loads Google Fonts, MailerLite,
-# and — only after the visitor accepts the cookie banner — GA4.
-# (The Meta pixel was removed from this site on 8 October 2026.) Because the consent-gated scripts do not load on a first
-# visit, the policy has not been observed against real post-consent
-# traffic yet. Watch the console for violations, then rename the header
-# to Content-Security-Policy to enforce it.
+# CSP is ENFORCED (4 Dec 2026), after a check of every sitemap page plus
+# /start, /privacy and a 404, before and after accepting the cookie
+# banner, with the policy enforced in a real browser: zero violations.
+# That check found GA4 sends its hits to analytics.google.com (the bare
+# domain, which *.analytics.google.com does not match), www.google.com
+# and stats.g.doubleclick.net, so those three are in connect-src.
+# This site loads MailerLite and, only after the visitor accepts the
+# cookie banner, GA4. Fonts are self-hosted; the Google Fonts hosts stay
+# allowed so an older cached page cannot break. (The Meta pixel was
+# removed on 8 October 2026.) Add any new third-party host here first.
 # ------------------------------------------------------------------
 [[headers]]
   for = "/*"
@@ -26,7 +30,7 @@
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), browsing-topics=()"
     Strict-Transport-Security = "max-age=63072000; includeSubDomains; preload"
     Cross-Origin-Opener-Policy = "same-origin-allow-popups"
-    Content-Security-Policy-Report-Only = "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://assets.mlcdn.com; script-src 'self' 'unsafe-inline' https://static.mailerlite.com https://assets.mlcdn.com https://*.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://assets.mlcdn.com https://assets.mailerlite.com https://static.mailerlite.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://clientportal.zandahealth.com; form-action 'self' https://assets.mlcdn.com https://assets.mailerlite.com"
+    Content-Security-Policy = "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://assets.mlcdn.com; script-src 'self' 'unsafe-inline' https://static.mailerlite.com https://assets.mlcdn.com https://*.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://assets.mlcdn.com https://assets.mailerlite.com https://static.mailerlite.com https://*.google-analytics.com https://*.analytics.google.com https://analytics.google.com https://www.google.com https://stats.g.doubleclick.net https://*.googletagmanager.com; frame-src https://clientportal.zandahealth.com; form-action 'self' https://assets.mlcdn.com https://assets.mailerlite.com"
 
 # Content-hashed images never change — cache them hard.
 [[headers]]
